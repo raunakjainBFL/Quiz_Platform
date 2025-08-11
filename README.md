@@ -1,2 +1,2 @@
-# Quiz_Platform
-An interactive Quiz Platform for creating quiz with reference links to the quiz created with login and register pages. 
+# quiz_platform
+A multi page interactive quiz platform with registration,login, and a quiz creation module
